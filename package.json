@@ -1,0 +1,20 @@
+{
+  "name": "book-midterm-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx functions-framework --target=api",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.4.6",
+    "firebase-admin": "^13.2.0",
+    "firebase-functions": "^6.3.2",
+    "multer": "^1.4.5-lts.2"
+  }
+}

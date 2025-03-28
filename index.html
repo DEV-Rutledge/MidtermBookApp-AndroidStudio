@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Book Management</h1>
+  
+  <form id="bookForm">
+    <input type="hidden" id="bookId">
+    <input type="text" id="title" placeholder="Title" required>
+    <input type="number" id="price" placeholder="Price" required>
+    <select id="genre">
+      <option>Thriller</option>
+      <option>Drama</option>
+      <option>Fantasy</option>
+      <option>Science Fiction</option>
+      <option>Classic</option>
+      <option>Romance</option>
+      <option>Mythology</option>
+      <option>Horror</option>
+      <option>Mystery</option>
+    </select>
+    <input type="file" id="image">
+    <button type="submit">Add / Update Book</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Genre</th>
+        <th>Image</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="bookList"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
